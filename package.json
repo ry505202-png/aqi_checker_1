@@ -1,0 +1,36 @@
+{
+  "name": "winter-smog-assistant",
+  "version": "0.1.0",
+  "description": "GenAI-powered assistant helping families and communities navigate severe winter smog and urban air pollution.",
+  "license": "MIT",
+  "keywords": [
+    "aqi",
+    "air-quality",
+    "cpcb",
+    "winter-smog",
+    "india",
+    "genai",
+    "nodejs"
+  ],
+  "type": "module",
+  "main": "src/server/main.js",
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/server/main.js",
+    "lint": "eslint .",
+    "lint:fix": "eslint . --fix",
+    "format": "prettier --write .",
+    "format:check": "prettier --check .",
+    "typecheck": "tsc -p jsconfig.json --noEmit",
+    "test": "node --test \"tests/**/*.test.js\"",
+    "test:coverage": "node --test --experimental-test-coverage \"tests/**/*.test.js\"",
+    "check": "npm run lint && npm run format:check && npm run typecheck && npm run test:coverage"
+  },
+  "devDependencies": {
+    "eslint": "10.15.0",
+    "prettier": "3.10.1",
+    "typescript": "7.0.2"
+  }
+}
